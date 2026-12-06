@@ -1,0 +1,9 @@
+# Never commit compiled Flutter web output into web/
+main.dart.js
+main.dart.js.map
+flutter.js
+flutter_bootstrap.js
+flutter_service_worker.js
+version.json
+assets/
+canvaskit/
